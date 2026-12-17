@@ -180,8 +180,6 @@
     "GBP/JPY:30m:VENDA:2026-11-16T18:00:00+00:00",
     "GBP/JPY:30m:VENDA:2026-11-17T04:30:00+00:00"
   ],
-  "last_summary_utc": "2026-12-17T16:45:20.369471+00:00",
-  "movement_alerts": {
-    "GBP/JPY": "SUBIDA"
-  }
+  "last_summary_utc": "2026-12-17T20:49:42.328417+00:00",
+  "movement_alerts": {}
 }
